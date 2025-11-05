@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card Component</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Kumbh Sans', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-[#19a2ae] min-h-screen flex items-center justify-center relative overflow-hidden">
+
+  <!-- Background circles -->
+  <img src="./images/bg-pattern-top.svg" alt="top pattern" class="absolute top-[-500px] left-[-300px] w-[700px] md:w-[900px]">
+  <img src="./images/bg-pattern-bottom.svg" alt="bottom pattern" class="absolute bottom-[-500px] right-[-300px] w-[700px] md:w-[900px]">
+
+  <!-- Card -->
+  <div class="bg-white rounded-2xl overflow-hidden shadow-lg text-center z-10 w-80 md:w-96">
+    <!-- Top Image -->
+    <div class="relative">
+      <img src="./images/bg-pattern-card.svg" alt="card background" class="w-full">
+      <img src="./images/image-victor.jpg" alt="Victor Crest" class="absolute left-1/2 transform -translate-x-1/2 -bottom-10 w-24 h-24 rounded-full border-[5px] border-white">
+    </div>
+
+    <!-- Profile Info -->
+    <div class="pt-14 pb-6">
+      <h2 class="text-lg font-bold text-gray-800">Victor Crest <span class="text-gray-400 font-normal">26</span></h2>
+      <p class="text-gray-400 text-sm mt-1">London</p>
+    </div>
+
+    <hr class="border-gray-200">
+
+    <!-- Stats -->
+    <div class="flex justify-around py-6">
+      <div>
+        <h3 class="text-lg font-bold text-gray-800">80K</h3>
+        <p class="text-gray-400 text-xs tracking-widest">Followers</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-gray-800">803K</h3>
+        <p class="text-gray-400 text-xs tracking-widest">Likes</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-gray-800">1.4K</h3>
+        <p class="text-gray-400 text-xs tracking-widest">Photos</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
